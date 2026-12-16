@@ -109,3 +109,5 @@ set -gx PATH "/home/dev/.local/bin" $PATH
 # terminal-wakatime setup
 set -gx PATH "$HOME/.wakatime" $PATH
 terminal-wakatime init fish | source
+
+thefuck --alias | source

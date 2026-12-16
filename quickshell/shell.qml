@@ -115,7 +115,7 @@ ShellRoot {
                 Rectangle{
                     id: batteryPill
                     height: parent.height
-                    width: 75
+                    width: 83
                     color: "#282828"
                     border.color: "#3c3836"
                     border.width: swayBorderWidth
@@ -126,11 +126,11 @@ ShellRoot {
                       font.family: "iosevka, monospace"
                       font.pixelSize: 11
                       Timer{
-                        interval: 60000; running: true; repeat: true
-                        onTriggered: batteryText.text=(!UPower.onBattery?"batt^: ":"batt: ")+UPower.displayDevice.percentage*100+"%"
+                        interval: 1000; running: true; repeat: true
+                        onTriggered: batteryText.text=(!UPower.onBattery?"batt^: ":"batt: ")+Math.round(UPower.displayDevice.percentage*100)+"%"
 
                       }
-                      Component.onCompleted: text=(!UPower.onBattery?"batt^: ":"batt: ")+UPower.displayDevice.percentage*100+"%"
+                      
 
 
 
