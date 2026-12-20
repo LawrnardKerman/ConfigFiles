@@ -57,8 +57,16 @@ bindsym Alt+Shift+s exec grim -g "$(slurp)" /tmp/swappy.png && swappy -f /tmp/sw
 
 ## Appearance
 
+bindsym $mod+Control+Shift+1 exec swaymsg output "*" bg ~/wallpapers/1.png fill
+bindsym $mod+Control+Shift+2 exec swaymsg output "*" bg ~/wallpapers/2.png fill
+bindsym $mod+Control+Shift+3 exec swaymsg output "*" bg ~/wallpapers/3.png fill
+bindsym $mod+Control+Shift+4 exec swaymsg output "*" bg ~/wallpapers/4.png fill
+bindsym $mod+Control+Shift+5 exec swaymsg output "*" bg ~/wallpapers/5.png fill
+
+
+
 include ~/.config/sway/appearance
-output * bg ~/bg.png fill
+output * bg ~/wallpapers/1.png fill
 #gaps inner 0
 gaps outer 2
 
@@ -85,4 +93,4 @@ input "type:touchpad" tap enabled
 input "type:touchpad" natural_scroll enabled
 input "type:touchpad" pointer_accel 0.5 
 
-input "type:pointer" pointer_accel 0.7
+input "type:pointer" pointer_accel 0.5
