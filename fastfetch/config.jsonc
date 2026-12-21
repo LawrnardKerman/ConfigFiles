@@ -16,107 +16,110 @@
           "length":40
         },
         {
+            "type": "host",
+            "key": "host",
+            "keyColor":"green"
+        },
+        {
             "type": "cpu",
-            "key": "|-cpu",
+            "key": "cpu",
             "keyColor": "green"
         },
         {
             "type": "gpu",
-            "key": "|-gpu",
+            "key": "gpu",
             "keyColor": "green"
         },
         {
             "type": "disk",
-            "key": "|-disk",
+            "key": "disk",
             "keyColor": "green"
         },
         {
             "type": "memory",
-            "key": "|-memory",
+            "key": "memory",
             "keyColor": "green"
         },
         {
             "type": "swap",
-            "key": "|-swap",
+            "key": "swap",
             "keyColor": "green"
         },
         {
             "type": "display",
-            "key": "|-display",
+            "key": "display",
             "keyColor": "green"
         },
         {
             "type": "battery",
-            "key": "|-battery",
+            "key": "battery",
             "keyColor": "green"
         },
         {
             "type": "bluetooth",
-            "key": "|-bluetooth",
+            "key": "bluetooth",
             "keyColor": "green"
         },
-        "break",
 
         {
             "type": "shell",
-            "key": "|-shell",
+            "key": "shell",
             "keyColor": "yellow"
         },
         { 
             "type": "terminal",
-            "key": "|-terminal",
+            "key": "terminal",
             "keyColor": "yellow"
         },
         {
             "type": "terminalfont",
-            "key": "|-font",
+            "key": "font",
             "keyColor": "yellow"
         },
         {
             "type": "wm",
-            "key": "|-window manager",
+            "key": "window manager",
             "keyColor": "yellow"
         },
         {
             "type": "theme",
-            "key": "|-theme",
+            "key": "theme",
             "keyColor": "yellow"
         },
-        "break",
         {
             "type": "os",
-            "key": "|-OS", // Just get your distro's logo off nerdfonts.com
+            "key": "OS", // Just get your distro's logo off nerdfonts.com
             "keyColor": "blue"
         },
         {
             "type": "kernel",
-            "key": "|-kernel",
+            "key": "kernel",
             "keyColor": "blue"
         },
         {
             "type": "packages",
-            "key": "|-packages",
+            "key": "packages",
             "keyColor": "blue"
         },
         {
             "type": "uptime",
-            "key": "|-uptime",
+            "key": "uptime",
             "keyColor": "blue"
         },
         {
             "type": "media",
-            "key": "|-media",
+            "key": "media",
             "keyColor": "blue"
         },
         {
             "type": "localip",
-            "key": "|-local ip",
+            "key": "local ip",
             "compact": true,
             "keyColor": "blue"
         },
         {
             "type": "locale",
-            "key": "|-locale",
+            "key": "locale",
             "keyColor": "blue"
         },
         "break",
