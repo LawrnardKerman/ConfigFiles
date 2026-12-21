@@ -1,11 +1,11 @@
 <table width="100%">
   <tr>
-    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42ba182a-fe2f-45b5-bc59-3becaf945ce5" /></td>
-    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ca3c6322-f71a-4f85-a5d0-dfc4e56a3bc6" /></td>
+    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9288516e-ca0b-4ac9-a1e8-efc9e339d953" /></td>
+    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bf115f31-16ab-42f8-b268-206e751a30b1" /></td>
   </tr>
   <tr>
-    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c9b1f245-4be0-42f0-adda-460a58f89066" /></td>
-    <td width="50%"><img height="1080" alt="image" src="https://github.com/user-attachments/assets/30a67a50-c902-4e2b-9cfe-a96eb9232e26" /></td>
+    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6eb00054-cda4-478a-8586-73905084bc3a" /></td>
+    <td width="50%"><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/78843db1-5c69-44df-a00b-a83415c34e63" /></td>
 
   </tr>
 </table>
@@ -59,5 +59,6 @@ sudo reboot
 | Mod + Shift + H / J / K / L | Move window left / down / up / right |
 | Mod + # | Switch to workspace # |
 | Mod + Shift + # | Move window to workspace # |
-| Mod + Escape | Lock screen |
+| Mod + Escape | Lock screen | 
+| Mod + Ctrl + Shift + # | Switch to wallpaper # ( ~/wallpapers/#.png) |
 | Alt + Shift + S | Screenshot region |
