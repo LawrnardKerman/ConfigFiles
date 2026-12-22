@@ -11,7 +11,7 @@
 </table>
 
 # ~~Corvid's~~Lawnard's Config
-This repo is *my* personal config files based off @TGYT-Dev 's files. Everything is themed after Gruvbox Dark Soft.
+This repo is *my* personal config files based off @TGYT-Dev 's files. Everything is themed after Gruvbox Dark Soft or Dark Medium.
 
 ## Installing 
 For whatever reason you may want to intall these do,
